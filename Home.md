@@ -1,7 +1,7 @@
 Welcome to the hspf wiki!
 
 # Compilers for hspf
-##Ubuntu
+## Ubuntu
 ### 16.04
 <pre>
 apt install gcc
